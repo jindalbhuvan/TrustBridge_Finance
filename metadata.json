@@ -1,0 +1,8 @@
+{
+  "name": "Remix: RM Copilot",
+  "description": "An advanced wealth management and advisor copilot for global AMCs, featuring CFA-compliant analytics, portfolio rebalancing, macro scenario simulators, and corporate financial projections powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

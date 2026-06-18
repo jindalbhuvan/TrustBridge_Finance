@@ -1,0 +1,50 @@
+[
+  {
+    "id": "c1",
+    "name": "Sovereign Abu Dhabi Capital Partners",
+    "clientType": "Sovereign Wealth Funds",
+    "capital": 150000000,
+    "objective": "Capital appreciation",
+    "desiredReturn": 12.5,
+    "riskLevel": "High",
+    "duration": 15,
+    "liquidityNeeds": "Low",
+    "constraints": "Strict compliance with international ESG boundaries, sovereign sanctions rules, and maximum active deviation thresholds under 5.0%."
+  },
+  {
+    "id": "c2",
+    "name": "Sterling London Pension Union",
+    "clientType": "pension funds",
+    "capital": 85000000,
+    "objective": "Capital preservation",
+    "desiredReturn": 6.8,
+    "riskLevel": "Medium",
+    "duration": 12,
+    "liquidityNeeds": "Medium",
+    "constraints": "ERISA fiduciary restrictions, high ongoing quarterly payoff requirements, legal risk parameters bound by AAA sovereign gilts."
+  },
+  {
+    "id": "c3",
+    "name": "Lady Amanda Sinclair",
+    "clientType": "HNI",
+    "capital": 25000000,
+    "objective": "Income generation",
+    "desiredReturn": 5.4,
+    "riskLevel": "Low",
+    "duration": 5,
+    "liquidityNeeds": "High",
+    "constraints": "Principal preservation priority, avoidance of maximum drawdown ranges over 10.0%, generational estate tax exemptions."
+  },
+  {
+    "id": "c4",
+    "name": "Apex Global Insurance Conglomerate",
+    "clientType": "Insurance Companies",
+    "capital": 120000000,
+    "objective": "Income generation",
+    "desiredReturn": 7.5,
+    "riskLevel": "Low",
+    "duration": 8,
+    "liquidityNeeds": "High",
+    "constraints": "Solvency II regulatory guidelines, high liability coverage duration matching, heavy allocations forced in high-grade bonds."
+  }
+]
