@@ -1292,7 +1292,7 @@ export default function App() {
                 {/* Right Side Image */}
                 <div className="md:col-span-5 h-full flex items-center justify-center">
                   <img
-                    src="/src/assets/images/trustbridge_about_hero_1781777685445.jpg"
+                    src="/trustbridge_about_hero_1781777685445.jpg"
                     alt="TrustBridge Financial Advisor"
                     className="w-full h-56 md:h-72 object-cover rounded-2xl shadow-xl border border-white/10 filter brightness-95"
                     referrerPolicy="no-referrer"
